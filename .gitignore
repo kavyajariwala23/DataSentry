@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+build/
+dist/
+.streamlit/secrets.toml
+/results/
+*.joblib
+*.log
+
+# Presentation and research notes belong in the DSML folder.
+/presentation/
